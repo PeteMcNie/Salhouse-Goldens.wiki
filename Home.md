@@ -13,4 +13,6 @@
 - Select the branch to merge into to `dev` NOT `master` (This is to enable the `CI/CD` pipeline to run)
 - Click Create Pull Request
 - Click Merge
-- Once merged into `dev`
+Once merged into `dev`:
+- In the Code tab or Pull request tab
+- Select `dev` and look to merge into `master`
